@@ -17,6 +17,7 @@ void castVote() {
         default: spoiledVotes++; printf("Invalid vote counted as spoiled.\n");
     }
 }
+%%%%%%%%%%%%%%%
 void showVotes() {
     printf("\n--- Voting Results ---\n");
     printf("Candidate A: %d votes\n", votesA);
@@ -24,6 +25,7 @@ void showVotes() {
     printf("Candidate C: %d votes\n", votesC);
     printf("Spoiled Votes: %d\n", spoiledVotes);
 }
+######################
 void findWinner() {
     printf("\n--- Winner ---\n");
     if (votesA > votesB && votesA > votesC)
@@ -37,6 +39,7 @@ void findWinner() {
 }
 int main() {
     int option;
+    @@@@@@@@@@@@@
 
     do {
         printf("\n--- Voting Menu ---\n");
